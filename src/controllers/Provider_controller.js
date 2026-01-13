@@ -1,4 +1,3 @@
-// src/controllers/Provider_controller.js
 const {
   onboardProvider,
   getProviderProfile,

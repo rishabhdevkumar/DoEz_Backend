@@ -1,4 +1,3 @@
-// src/routes/review_routes.js
 const express = require('express');
 const { submit, getProviderReviews, getAllReviews } = require('../controllers/review_controller');
 const { isAuthenticated, isAuthorized } = require('../middlewares/authMiddleware');

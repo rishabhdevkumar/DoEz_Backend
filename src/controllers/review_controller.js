@@ -1,4 +1,3 @@
-// src/controllers/review_controller.js
 const { submitReview, getProviderReviewsService, getAllReviewsService } = require("../services/review_services");
 
 async function submit(req, res) {

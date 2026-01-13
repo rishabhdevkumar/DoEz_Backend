@@ -1,4 +1,3 @@
-// src/repositories/subservice_repository.js
 const mongoose = require('mongoose');
 const SubService = require('../schema/Subservice_schema');
 

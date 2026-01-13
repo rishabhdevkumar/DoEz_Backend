@@ -1,4 +1,3 @@
-// src/schema/Review_schema.js
 const mongoose = require("mongoose");
 
 const reviewSchema = new mongoose.Schema(

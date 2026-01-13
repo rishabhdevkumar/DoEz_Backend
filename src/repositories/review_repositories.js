@@ -1,4 +1,3 @@
-// src/repositories/review_repository.js
 const Review = require("../schema/review_schema");
 
 async function createReview(data) {

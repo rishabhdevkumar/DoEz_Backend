@@ -1,4 +1,3 @@
-// src/repositories/service_repository.js
 const mongoose = require('mongoose');
 const Service = require('../schema/Service_schema');
 
@@ -7,7 +6,7 @@ async function createService(serviceData) {
         const service = new Service(serviceData);
         return await service.save();
     } catch (error) {
-        throw error; // directly throw to be handled in controller
+        throw error; 
     }
 }
 

@@ -14,7 +14,7 @@ const {
 
 const router = express.Router();
 
-router.get("/customer", isAuthenticated, getCustomerBookings); // removed :id as we get userid from user.id
+router.get("/customer", isAuthenticated, getCustomerBookings); 
 router.put("/:id/cancel", isAuthenticated, cancelBooking);
 router.get(
   "/provider",
@@ -28,6 +28,6 @@ router.put(
   isAuthorized(["provider"]),
   updateBookingStatus
 );
-router.post("/", isAuthenticated, createBooking); // Add a booking (customer only)
-router.get("/", isAuthenticated, isAuthorized(["admin"]), getAllBookings); // Admin-only list
+router.post("/", isAuthenticated, createBooking); 
+router.get("/", isAuthenticated, isAuthorized(["admin"]), getAllBookings); 
 module.exports = router;
